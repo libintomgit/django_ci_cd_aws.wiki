@@ -1,6 +1,6 @@
 >PROJECT COMPLETION PERCENTAGE : **0%**<br><br>
 >PROJECT DOCUMENTATION PERCENTAGE : **0%**<br><br>
->LAST MODIFIED : 14/ NOV /2022
+>LAST MODIFIED : **14/ NOV /2022**
 
 # Welcome to the django_ci_cd_aws wiki | [Libin Tom](https://www.linkedin.com/in/libintomkk/)
 
